@@ -1,6 +1,6 @@
-### **Would you assign yourself to a GitHub issue which is vague, too broad, or a total mystery? **
-### **- Probably not.**
-
+### Would you assign yourself to a GitHub issue which is vague, too broad, or a total mystery? 
+### - Probably not.
+---
 ## Please follow these 3 rules when creating issues. Always!
 **1) Issue title:**
 Always start with a verb, e.g. "Create...", "Add...", "Decide...", etc.
