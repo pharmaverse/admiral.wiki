@@ -6,12 +6,18 @@
 Always start with a verb, e.g. "Create...", "Add...", "Decide...", etc.
 
 **2) Issue description:**
-Always put the Definition of Done (DoD), i.e. what is the outcome, when do we know the issue is done? What are the acceptance criteria?
-e.g.
-**DoD:**
-- [ ] 
+Always put the Goal or Definition of Done (DoD), i.e. what is the outcome, when do we know the issue is done? What are the acceptance criteria?
+
+e.g. "Goal: plan date, content, audience, preparations and delivery of demo No 3."
+
+### **Definition of Done:**
+- [ ] Draft guidance available in gDrive as gDoc
+- [ ] Team review completed
 
 **3) Always put a time guesstimate**
-First of all this is a good check whether the issue is doable within 1 sprint (2 weeks for us).
-Is doesn't need to be precise.
+
+Currently we add the time estimate to the issue title. E.g. "describe a programming workflow for ADEX **(3h)**"
+
+It doesn't need to be precise.
+First of all this is a good check whether the issue is doable within 1 sprint (= 2 weeks for us).
 Include the total time of all people involved. So, if it is a 1 hour meeting with 3 team members, the time is 3 hours.
