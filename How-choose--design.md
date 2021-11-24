@@ -1,0 +1,3 @@
+- minimize dependencies
+- ease of maintainability
+- ease of use
