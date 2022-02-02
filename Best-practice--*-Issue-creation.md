@@ -8,6 +8,8 @@
 - when an issue is too broad or not ready to be worked on, use `NOT READY` label
 ---
 ## Please follow these 3 rules when creating issues. Always!
+**0) Select the project and label in issue metadata
+
 **1) Issue title:**
 Always start with a verb, e.g. "Create...", "Add...", "Decide...", etc.
 
